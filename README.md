@@ -8,7 +8,7 @@ The crate uses heat, darkness, and a narrow entryway to draw the snake in on its
 
 ## Controller
 
-William Hasey wrote the controller code. `firmware/PythonCageButtons/` is the final Arduino sketch. It runs an 18-state menu-driven state machine that:
+`firmware/PythonCageButtons/` is the final Arduino sketch. It runs an 18-state menu-driven state machine that:
 
 - **Weighs the snake:** reads a 4-cell load cell array through an HX711 ADC, with tare and reset options.
 - **Holds the temperature:** reads DS18B20 probes over 1-Wire every 5 seconds and switches the heat panel through a relay to keep the crate within 1 °F of a set point, with alarms below 70 °F and above 90 °F.
